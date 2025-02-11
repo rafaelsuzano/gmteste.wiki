@@ -1,1 +1,1 @@
-Welcome to the gmteste wiki!
+Como instalar o cypress
